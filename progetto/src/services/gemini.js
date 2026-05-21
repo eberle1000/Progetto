@@ -1,4 +1,4 @@
-const GEMINI_KEY = 'AIzaSyBcPUZKqumz5E1so-L2A1YlhcZSlk38YQ4'
+const GEMINI_KEY = import.meta.env.VITE_GEMINI
 
 export async function chiamaGemini(prompt) {
   try {

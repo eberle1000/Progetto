@@ -1,4 +1,4 @@
-const chiave = 'pub_771f6c1aeaab42eebd4a71d5ca1b25b0'
+const chiave = import.meta.env.VITE_NOTIZIE
 const sito = 'https://newsdata.io/api/1/news'
 
 const categorieing = {
