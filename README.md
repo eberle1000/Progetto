@@ -1,2 +1,4 @@
 # Progetto
-https://freenewsapi.io/
+https://newsdata.io/
+
+
